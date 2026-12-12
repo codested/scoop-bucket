@@ -1,19 +1,19 @@
 {
-    "version": "0.14.7",
+    "version": "0.14.9",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/codested/chagg/releases/download/0.14.7/chagg-windows-amd64.zip",
+            "url": "https://github.com/codested/chagg/releases/download/0.14.9/chagg-windows-amd64.zip",
             "bin": [
                 "chagg.exe"
             ],
-            "hash": "29706c07001cdc7f035290e723e510311e2a693bc1c9527f6d2b7a8d1d0afeb0"
+            "hash": "b42a3dd61e465c2a0a1a0e0b2f59aedbb6e14879093ab3f3230e66bf5ab2ae4e"
         },
         "arm64": {
-            "url": "https://github.com/codested/chagg/releases/download/0.14.7/chagg-windows-arm64.zip",
+            "url": "https://github.com/codested/chagg/releases/download/0.14.9/chagg-windows-arm64.zip",
             "bin": [
                 "chagg.exe"
             ],
-            "hash": "f9dd60ad46c898200cba23e435442fe898f7ec38a31c029e0f7ed0c128d31cee"
+            "hash": "6534d249bf1e6b3e8b7375531303dce27ab5fc8fced0c1bfe1e451b9dd9f2150"
         }
     },
     "homepage": "https://chagg.dev",
